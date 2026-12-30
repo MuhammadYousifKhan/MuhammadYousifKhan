@@ -17,11 +17,11 @@
   <circle cx="54" cy="30" r="5.5" fill="#ffbd2e"/>
   <circle cx="74" cy="30" r="5.5" fill="#27c93f"/>
 
-  <text x="40" y="66" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#c9d1d9">
+  <text x="40" y="66" textLength="516" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#c9d1d9">
     <tspan fill="#34d399">$</tspan> exit  <tspan fill="#8b949e">— thanks for stopping by. Let's build something.</tspan>
   </text>
 
-  <rect x="472" y="51" width="10" height="19" fill="#38bdf8">
+  <rect x="562" y="51" width="10" height="19" fill="#38bdf8">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
